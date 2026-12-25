@@ -4,7 +4,7 @@ gem "rails", "~> 8.1.4"
 gem "propshaft"
 gem "puma", ">= 5.0"
 
-gem "faraday", "~> 2.12"
+gem "faraday", "~> 2.17"
 gem "faraday-retry", "~> 2.2"
 gem "redis", "~> 5.3"
 gem "rack-attack", "~> 6.7"
